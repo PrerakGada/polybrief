@@ -19,3 +19,9 @@ frontend/.vite/
 # Env
 .env
 .env.local
+
+# Local-only design / planning notes (not pushed)
+.local-docs/
+
+# Build artefacts
+frontend/tsconfig.tsbuildinfo
