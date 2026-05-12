@@ -1,0 +1,17 @@
+[
+  {
+    "id": "n1",
+    "source": "Cats are small carnivorous mammals. They have lived alongside humans for thousands of years. Domestic cats vary in size, coat, and temperament. Many people adopt cats as pets for companionship. Cats can hunt rodents effectively.",
+    "reference": "Cats are domestic mammals kept as pets that vary in appearance and hunt rodents."
+  },
+  {
+    "id": "n2",
+    "source": "Quantum entanglement is a phenomenon where pairs of particles share correlated states. Measuring one immediately constrains the state of the other regardless of distance. The effect was famously called spooky action at a distance.",
+    "reference": "Quantum entanglement correlates particle states across distance, famously called spooky action at a distance."
+  },
+  {
+    "id": "n3",
+    "source": "Bicycles have been a popular mode of transportation since the 19th century. They are efficient, low-cost, and good for health. Modern bicycles come in many varieties including mountain, road, and electric.",
+    "reference": "Bicycles, around since the 19th century, are efficient transport with many modern varieties."
+  }
+]
