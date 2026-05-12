@@ -9,7 +9,40 @@ Multi-document summarizer with ensemble topic-relevance detection, hybrid extrac
 - **Analytics**: similarity heatmap, per-method breakdown table, extracted key sentences, document statistics.
 - **ROUGE evaluation**: bundled mini-datasets, ROUGE-1/2/L scores per doc and averaged.
 
-## Quickstart (macOS, Apple Silicon)
+## Quickstart — one command
+
+**Prerequisites** (install once):
+- Python 3.11 or newer — https://www.python.org/downloads/
+- Node.js 18 or newer — https://nodejs.org/en/download
+
+**macOS / Linux**
+
+```bash
+./start.sh
+```
+
+**Windows**
+
+Double-click `start.bat` (or run it from PowerShell / Command Prompt).
+
+The script will:
+1. Create the Python virtualenv and install backend deps.
+2. Install frontend npm deps.
+3. Copy `.env` files from `.env.example` if missing.
+4. Pre-download all ML models (~1.5GB the first time, then cached forever):
+   - `all-MiniLM-L6-v2` (~90MB)
+   - `distilbart-cnn-12-6` (~600MB)
+   - `google/flan-t5-base` (~250MB)
+5. Start the backend (http://localhost:8000) and frontend (http://localhost:5173).
+6. Open the app in your browser.
+
+Re-runs skip everything that's already set up — typical second-run startup is under 10 seconds.
+
+Stop with Ctrl-C (macOS/Linux) or close the spawned server windows (Windows).
+
+## Manual quickstart
+
+If you'd rather wire it up yourself:
 
 ```bash
 # backend
@@ -26,11 +59,6 @@ npm run dev
 ```
 
 Open http://localhost:5173.
-
-First-run model downloads (~1.5GB total):
-- `all-MiniLM-L6-v2` (~90MB)
-- `distilbart-cnn-12-6` (~600MB)
-- `google/flan-t5-base` (~250MB)
 
 ## Optional: Phi-3 mini via Ollama
 

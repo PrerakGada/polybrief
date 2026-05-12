@@ -35,6 +35,10 @@ dev = [
   "mypy>=1.10",
 ]
 
+[tool.setuptools.packages.find]
+include = ["app*"]
+exclude = ["data*", "tests*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 asyncio_mode = "auto"
